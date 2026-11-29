@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T03:11:34.346750+00:00",
-  "cutoff": "2026-11-21T03:11:33.392751+00:00",
+  "generated_at": "2026-11-29T01:57:13.865425+00:00",
+  "cutoff": "2026-11-22T01:57:12.694446+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "source": "blog_deepmind",
@@ -92,14 +92,6 @@
       "published_at": "2026-11-23T08:00:00+00:00",
       "author": "",
       "lead_paragraph": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-    },
-    {
-      "source": "blog_openai",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
     },
     {
       "source": "blog_deepmind",
