@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T01:57:13.865425+00:00",
-  "cutoff": "2026-11-22T01:57:12.694446+00:00",
+  "generated_at": "2026-11-30T02:33:56.072205+00:00",
+  "cutoff": "2026-11-23T02:33:54.664190+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -19,7 +19,7 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "source": "blog_anthropic",
@@ -162,14 +162,6 @@
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "published_at": "2026-11-25T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "published_at": "2026-11-23T00:00:00+00:00",
       "author": "",
       "lead_paragraph": ""
     }
