@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T09:47:50.908981+00:00",
-  "cutoff": "2026-11-24T09:47:49.474592+00:00",
+  "generated_at": "2026-12-02T16:39:20.148625+00:00",
+  "cutoff": "2026-11-25T16:39:12.170199+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -13,7 +13,7 @@
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "source": "blog_huggingface",
@@ -25,10 +25,26 @@
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 0
+      "count": 15
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+      "source": "blog_openai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "author": "",
+      "lead_paragraph": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
     {
       "source": "blog_openai",
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -54,42 +70,50 @@
       "lead_paragraph": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
     },
     {
-      "source": "blog_openai",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published_at": "2026-11-24T13:00:00+00:00",
+      "source": "blog_deepmind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published_at": "2026-12-01T17:01:46+00:00",
       "author": "",
-      "lead_paragraph": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "source": "blog_openai",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published_at": "2026-11-24T11:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+      "lead_paragraph": ""
     },
     {
       "source": "blog_deepmind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "published_at": "2026-11-24T13:07:53+00:00",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published_at": "2026-12-01T16:58:29+00:00",
       "author": "",
-      "lead_paragraph": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+      "lead_paragraph": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "author": "",
+      "lead_paragraph": ""
     },
     {
       "source": "blog_huggingface",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "published_at": "2026-11-30T22:15:02+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "published_at": "2026-11-30T16:17:39+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -142,20 +166,124 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "published_at": "2026-11-25T10:22:09+00:00",
-      "author": "",
-      "lead_paragraph": ""
+      "source": "blog_anthropic",
+      "title": "Redeploying Claude Fable 5",
+      "url": "https://www.anthropic.com/news/redeploying-fable-5",
+      "published_at": "2026-12-02T13:54:59.950000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Anthropic is redeploying Claude Fable 5 starting July 1, with updated cyber safeguards and a new jailbreak framework."
     },
     {
-      "source": "blog_huggingface",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
+      "source": "blog_anthropic",
+      "title": "Fable 5's cyber safeguards and our jailbreak framework",
+      "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+      "published_at": "2026-12-02T13:54:20.757000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework"
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Haiku 4.5",
+      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "published_at": "2026-12-02T03:00:59.138000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Haiku 4.5, our latest small model, is available today to all users."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Claude Opus 4.6",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "published_at": "2026-12-02T03:00:59.137000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Opus 5",
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "published_at": "2026-12-02T03:00:59.136000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Claude for Life Sciences",
+      "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+      "published_at": "2026-12-02T03:00:59.135000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Corps",
+      "url": "https://www.anthropic.com/news/claude-corps",
+      "published_at": "2026-12-02T03:00:59.135000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing the Anthropic Cyber Mission",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "published_at": "2026-12-02T03:00:59.134000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Opus 4.5",
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "published_at": "2026-12-02T03:00:59.133000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Sonnet 4.5",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "published_at": "2026-12-02T03:00:59.132000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Advancing Claude in healthcare and the life sciences",
+      "url": "https://www.anthropic.com/news/healthcare-life-sciences",
+      "published_at": "2026-12-02T03:00:59.131000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Agents for financial services",
+      "url": "https://www.anthropic.com/news/finance-agents",
+      "published_at": "2026-12-02T03:00:59.130000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Claude Sonnet 5",
+      "url": "https://www.anthropic.com/news/claude-sonnet-5",
+      "published_at": "2026-12-02T03:00:59.129000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Introducing Sonnet 4.6",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+      "published_at": "2026-12-02T03:00:59.128000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Advancing Claude for Financial Services",
+      "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+      "published_at": "2026-12-02T03:00:59.128000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports."
     }
   ]
 }
