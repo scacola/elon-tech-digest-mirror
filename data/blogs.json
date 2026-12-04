@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T20:57:34.506489+00:00",
-  "cutoff": "2026-11-26T20:57:28.161020+00:00",
+  "generated_at": "2026-12-04T10:35:49.469425+00:00",
+  "cutoff": "2026-11-27T10:35:43.337971+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -159,6 +159,14 @@
     },
     {
       "source": "blog_huggingface",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "published_at": "2026-12-03T15:55:32+00:00",
@@ -238,18 +246,18 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
+      "source": "blog_anthropic",
+      "title": "Claude Science, an AI workbench for scientists",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "published_at": "2026-12-03T23:47:46.030000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources."
     },
     {
       "source": "blog_anthropic",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "published_at": "2026-12-03T03:17:19.526000+00:00",
+      "published_at": "2026-12-03T23:14:46.823000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
     },
@@ -356,14 +364,6 @@
       "published_at": "2026-12-02T03:00:59.129000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Sonnet 4.6",
-      "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
-      "published_at": "2026-12-02T03:00:59.128000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design."
     }
   ]
 }
