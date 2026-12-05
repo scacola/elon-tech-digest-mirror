@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:35:50.089854+00:00",
-  "cutoff": "2026-12-01T10:35:49.634392+00:00",
+  "generated_at": "2026-12-05T02:50:44.653020+00:00",
+  "cutoff": "2026-12-02T02:50:43.029140+00:00",
   "window_hours": 72,
   "items": [
     {
@@ -644,7 +644,7 @@
       "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "authors": [
         "Andy Zeyi Liu",
-        "Hoaran Sun",
+        "Haoran Sun",
         "Yagiz Devre",
         "Lukas Kuhn",
         "Michael Li"
@@ -1396,7 +1396,7 @@
         "Chaoyi Zhao",
         "Andrew W. Lo"
       ],
-      "abstract": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials.gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and protocol text reduced three-class Brier loss by 1.06% (paired 95% CI 0.98% to 1.15%). Among the 5% of trial-quarters flagged at each quarter end, the proportion followed by an early-stopping report wit",
+      "abstract": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and protocol text reduced three-class Brier loss by 1.06% (paired 95% CI 0.98% to 1.15%). Among the 5% of trial-quarters flagged at each quarter end, the proportion followed by an early-stopping report w",
       "primary_category": "cs.LG",
       "submitted_at": "2026-12-03T17:05:22Z",
       "updated_at": "2026-12-03T17:05:22Z",

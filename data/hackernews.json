@@ -1,177 +1,247 @@
 {
-  "generated_at": "2026-12-04T10:36:05.693633+00:00",
-  "cutoff": "2026-12-03T10:35:50.234448+00:00",
+  "generated_at": "2026-12-05T02:51:01.401286+00:00",
+  "cutoff": "2026-12-04T02:50:44.757628+00:00",
   "window_hours": 24,
   "items": [
     {
-      "hn_id": 50749376,
-      "title": "Prelude 9B open European model",
-      "score": 902,
-      "by": "magru",
-      "comments": 232,
-      "created_at": "2026-12-03T17:32:51+00:00",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "discussion_url": "https://news.ycombinator.com/item?id=50749376"
+      "hn_id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 788,
+      "by": "cbeuw",
+      "comments": 551,
+      "created_at": "2026-12-04T16:00:11+00:00",
+      "url": "https://an.dywa.ng/ecc.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50762585"
     },
     {
-      "hn_id": 50749139,
-      "title": "Rex is now available to everyone",
-      "score": 880,
-      "by": "kylebarron",
-      "comments": 301,
-      "created_at": "2026-12-03T17:20:53+00:00",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "discussion_url": "https://news.ycombinator.com/item?id=50749139"
-    },
-    {
-      "hn_id": 50748168,
-      "title": "How far behind are open-weight models?",
-      "score": 678,
-      "by": "ModelForge",
-      "comments": 534,
-      "created_at": "2026-12-03T16:22:57+00:00",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=50748168"
-    },
-    {
-      "hn_id": 50754860,
-      "title": "I quit big tech to build with AI",
-      "score": 607,
-      "by": "James_Stryker_D",
-      "comments": 294,
-      "created_at": "2026-12-04T00:55:48+00:00",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "discussion_url": "https://news.ycombinator.com/item?id=50754860"
-    },
-    {
-      "hn_id": 50746447,
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "score": 525,
-      "by": "randycupertino",
-      "comments": 184,
-      "created_at": "2026-12-03T14:43:06+00:00",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50746447"
-    },
-    {
-      "hn_id": 50747624,
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "score": 506,
-      "by": "cmrdporcupine",
-      "comments": 170,
-      "created_at": "2026-12-03T15:52:34+00:00",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "discussion_url": "https://news.ycombinator.com/item?id=50747624"
-    },
-    {
-      "hn_id": 50750276,
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "score": 442,
-      "by": "tatersolid",
-      "comments": 74,
-      "created_at": "2026-12-03T18:29:02+00:00",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "discussion_url": "https://news.ycombinator.com/item?id=50750276"
-    },
-    {
-      "hn_id": 50752383,
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "score": 249,
-      "by": "outcome",
-      "comments": 228,
-      "created_at": "2026-12-03T20:58:47+00:00",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50752383"
-    },
-    {
-      "hn_id": 50756365,
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "score": 215,
-      "by": "ryan_j_naughton",
-      "comments": 184,
-      "created_at": "2026-12-04T04:14:12+00:00",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "discussion_url": "https://news.ycombinator.com/item?id=50756365"
-    },
-    {
-      "hn_id": 50754549,
-      "title": "Personal Finance in Claude",
-      "score": 173,
-      "by": "alwillis",
-      "comments": 167,
-      "created_at": "2026-12-04T00:23:05+00:00",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "discussion_url": "https://news.ycombinator.com/item?id=50754549"
+      "hn_id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "score": 571,
+      "by": "sheep1165",
+      "comments": 321,
+      "created_at": "2026-12-04T13:35:38+00:00",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50760520"
     },
     {
       "hn_id": 50757517,
       "title": "Intellectual Debt After Generative AI",
-      "score": 165,
+      "score": 494,
       "by": "theanonymousone",
-      "comments": 143,
+      "comments": 345,
       "created_at": "2026-12-04T07:24:44+00:00",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "discussion_url": "https://news.ycombinator.com/item?id=50757517"
     },
     {
-      "hn_id": 50745806,
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "score": 164,
-      "by": "acossta",
-      "comments": 15,
-      "created_at": "2026-12-03T14:02:25+00:00",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50745806"
+      "hn_id": 50756365,
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "score": 359,
+      "by": "ryan_j_naughton",
+      "comments": 323,
+      "created_at": "2026-12-04T04:14:12+00:00",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "discussion_url": "https://news.ycombinator.com/item?id=50756365"
     },
     {
-      "hn_id": 50746009,
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "score": 139,
-      "by": "zener79",
-      "comments": 52,
-      "created_at": "2026-12-03T14:15:12+00:00",
-      "url": "https://github.com/giovantenne/nixorium",
-      "discussion_url": "https://news.ycombinator.com/item?id=50746009"
-    },
-    {
-      "hn_id": 50752625,
-      "title": "Honeypots that hack the hacking agent back",
-      "score": 96,
-      "by": "_____k",
-      "comments": 25,
-      "created_at": "2026-12-03T21:20:34+00:00",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "discussion_url": "https://news.ycombinator.com/item?id=50752625"
+      "hn_id": 50764475,
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 318,
+      "by": "speckx",
+      "comments": 178,
+      "created_at": "2026-12-04T18:03:19+00:00",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "discussion_url": "https://news.ycombinator.com/item?id=50764475"
     },
     {
       "hn_id": 50758542,
       "title": "An OS with no threads: The Actor Model",
-      "score": 20,
+      "score": 303,
       "by": "ingve",
-      "comments": 4,
+      "comments": 141,
       "created_at": "2026-12-04T09:34:13+00:00",
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "discussion_url": "https://news.ycombinator.com/item?id=50758542"
     },
     {
+      "hn_id": 50760716,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "score": 251,
+      "by": "jcolot",
+      "comments": 146,
+      "created_at": "2026-12-04T13:52:04+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "discussion_url": "https://news.ycombinator.com/item?id=50760716"
+    },
+    {
+      "hn_id": 50768834,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "score": 205,
+      "by": "maplet",
+      "comments": 75,
+      "created_at": "2026-12-05T00:32:42+00:00",
+      "url": "https://echo.ls/dots-cwc/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50768834"
+    },
+    {
       "hn_id": 50756452,
       "title": "Plain Text Accounting",
-      "score": 15,
+      "score": 174,
       "by": "saikatsg",
-      "comments": 2,
+      "comments": 68,
       "created_at": "2026-12-04T04:29:23+00:00",
       "url": "https://plaintextaccounting.org/",
       "discussion_url": "https://news.ycombinator.com/item?id=50756452"
     },
     {
-      "hn_id": 50757498,
-      "title": "Zoho stops training developers because it doesn't think they'll get jobs",
-      "score": 7,
-      "by": "pjmlp",
+      "hn_id": 50765700,
+      "title": "Measuring model capabilities for pacing the frontier",
+      "score": 147,
+      "by": "georgehill",
+      "comments": 69,
+      "created_at": "2026-12-04T19:32:35+00:00",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "discussion_url": "https://news.ycombinator.com/item?id=50765700"
+    },
+    {
+      "hn_id": 50765708,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "score": 107,
+      "by": "cyril-crutches",
+      "comments": 40,
+      "created_at": "2026-12-04T19:33:25+00:00",
+      "url": "https://github.com/needlestack/lest-c64",
+      "discussion_url": "https://news.ycombinator.com/item?id=50765708"
+    },
+    {
+      "hn_id": 50767519,
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "score": 79,
+      "by": "shinryuu",
+      "comments": 16,
+      "created_at": "2026-12-04T22:01:24+00:00",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50767519"
+    },
+    {
+      "hn_id": 50769342,
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "score": 55,
+      "by": "xhevahir",
+      "comments": 6,
+      "created_at": "2026-12-05T01:56:13+00:00",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "discussion_url": "https://news.ycombinator.com/item?id=50769342"
+    },
+    {
+      "hn_id": 50769076,
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "score": 48,
+      "by": "acossta",
+      "comments": 10,
+      "created_at": "2026-12-05T01:08:51+00:00",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "discussion_url": "https://news.ycombinator.com/item?id=50769076"
+    },
+    {
+      "hn_id": 50765531,
+      "title": "Who is accountable for the acts of AI systems?",
+      "score": 45,
+      "by": "nadis",
+      "comments": 63,
+      "created_at": "2026-12-04T19:20:57+00:00",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "discussion_url": "https://news.ycombinator.com/item?id=50765531"
+    },
+    {
+      "hn_id": 50765013,
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "score": 44,
+      "by": "zzzeek",
+      "comments": 25,
+      "created_at": "2026-12-04T18:44:07+00:00",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50765013"
+    },
+    {
+      "hn_id": 50766754,
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "score": 26,
+      "by": "MykhailoSailor",
+      "comments": 10,
+      "created_at": "2026-12-04T20:58:12+00:00",
+      "url": "https://offlaneai.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50766754"
+    },
+    {
+      "hn_id": 50766296,
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "score": 23,
+      "by": "cybermango",
+      "comments": 6,
+      "created_at": "2026-12-04T20:23:20+00:00",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50766296"
+    },
+    {
+      "hn_id": 50765469,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "score": 21,
+      "by": "qtk8",
+      "comments": 8,
+      "created_at": "2026-12-04T19:15:57+00:00",
+      "url": "https://forcechains.jkool.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50765469"
+    },
+    {
+      "hn_id": 50768492,
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "score": 16,
+      "by": "MilnerRoute",
+      "comments": 2,
+      "created_at": "2026-12-04T23:48:09+00:00",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50768492"
+    },
+    {
+      "hn_id": 50764740,
+      "title": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+      "score": 9,
+      "by": "spidi123q",
       "comments": 0,
-      "created_at": "2026-12-04T07:21:24+00:00",
-      "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
-      "discussion_url": "https://news.ycombinator.com/item?id=50757498"
+      "created_at": "2026-12-04T18:22:29+00:00",
+      "url": "https://pushqueue.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50764740"
+    },
+    {
+      "hn_id": 50767824,
+      "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+      "score": 9,
+      "by": "ColinWright",
+      "comments": 4,
+      "created_at": "2026-12-04T22:31:32+00:00",
+      "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
+      "discussion_url": "https://news.ycombinator.com/item?id=50767824"
+    },
+    {
+      "hn_id": 50769329,
+      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+      "score": 7,
+      "by": "hydrolox",
+      "comments": 0,
+      "created_at": "2026-12-05T01:54:12+00:00",
+      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "discussion_url": "https://news.ycombinator.com/item?id=50769329"
+    },
+    {
+      "hn_id": 50766634,
+      "title": "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
+      "score": 6,
+      "by": "shipbastion",
+      "comments": 0,
+      "created_at": "2026-12-04T20:48:20+00:00",
+      "url": "https://zcoldwater.github.io/launch-audit-reports/indie-launch-benchmark-2026/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50766634"
     }
   ]
 }
