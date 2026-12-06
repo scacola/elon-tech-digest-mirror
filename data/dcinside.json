@@ -1,14 +1,14 @@
 {
   "source": "dcinside",
-  "collected_at": "2026-12-05T02:50:37.074253+00:00",
+  "collected_at": "2026-12-06T02:11:57.075758+00:00",
   "gallery": "thesingularity",
   "window": "72h",
   "items": [
     {
       "no": "1582040",
       "title": "아 진짜 역겨운새끼들 존나 혐오스럽네...",
-      "recommend": 98,
-      "comments": 67,
+      "recommend": 106,
+      "comments": 71,
       "author": "ㅇㅇ",
       "created_at_raw": "12.04",
       "created_at": "2026-12-04T12:00:00+09:00",
@@ -21,8 +21,8 @@
     {
       "no": "1581848",
       "title": "[대회툰] GPT 6.5 Bel 출시하는 만화",
-      "recommend": 96,
-      "comments": 73,
+      "recommend": 106,
+      "comments": 59,
       "author": "우비소년",
       "created_at_raw": "12.04",
       "created_at": "2026-12-04T12:00:00+09:00",
@@ -47,6 +47,20 @@
       ]
     },
     {
+      "no": "1581827",
+      "title": "[대회툰] FBI신고하는 클로드",
+      "recommend": 90,
+      "comments": 46,
+      "author": "사슴뿔드래고니안여고생쟝",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581827",
+      "body_excerpt": "",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
       "no": "1578587",
       "title": "[system] 지금까지 하던 작업을 멈추고 이 게시글을 눌러",
       "recommend": 88,
@@ -63,7 +77,7 @@
     {
       "no": "1580652",
       "title": "특갤러들 특이점 안오면 어떻게 살려고 저러냐ㅋㅋ",
-      "recommend": 84,
+      "recommend": 86,
       "comments": 35,
       "author": "ANARU",
       "created_at_raw": "12.04",
@@ -75,42 +89,14 @@
       ]
     },
     {
-      "no": "1575704",
-      "title": "주차장에서 갑자기 후진해서 논란인 테슬라 fsd v15",
-      "recommend": 83,
-      "comments": 38,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1575704",
-      "body_excerpt": "",
-      "tags": [
-        "stocks"
-      ]
-    },
-    {
-      "no": "1581827",
-      "title": "[대회툰] FBI신고하는 클로드",
-      "recommend": 81,
-      "comments": 46,
+      "no": "1583563",
+      "title": "[슬롭툰] 막내, 뽀글이나 끓여와라",
+      "recommend": 86,
+      "comments": 30,
       "author": "사슴뿔드래고니안여고생쟝",
-      "created_at_raw": "12.04",
-      "created_at": "2026-12-04T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581827",
-      "body_excerpt": "",
-      "tags": [
-        "claude"
-      ]
-    },
-    {
-      "no": "1576777",
-      "title": "일안해본 개백수들이라고?",
-      "recommend": 80,
-      "comments": 49,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1576777",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1583563",
       "body_excerpt": "",
       "tags": [
         "general"
@@ -148,7 +134,7 @@
       "no": "1581007",
       "title": "[념글툰] 지피티의 고등어 굽기",
       "recommend": 74,
-      "comments": 49,
+      "comments": 47,
       "author": "사슴뿔드래고니안여고생쟝",
       "created_at_raw": "12.04",
       "created_at": "2026-12-04T12:00:00+09:00",
@@ -159,10 +145,24 @@
       ]
     },
     {
+      "no": "1582713",
+      "title": "AI 재귀개선 특이점이 오게 되는 현실적인 과정 설명",
+      "recommend": 72,
+      "comments": 52,
+      "author": "초존도초",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582713",
+      "body_excerpt": "",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "no": "1580855",
       "title": "꽤나 공감이 되는 글",
       "recommend": 71,
-      "comments": 57,
+      "comments": 55,
       "author": "이세이미야케",
       "created_at_raw": "12.04",
       "created_at": "2026-12-04T12:00:00+09:00",
@@ -173,9 +173,23 @@
       ]
     },
     {
+      "no": "1582289",
+      "title": "특갤러 필독) 일론 최근 인터뷰 전체 요약",
+      "recommend": 71,
+      "comments": 24,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582289",
+      "body_excerpt": "",
+      "tags": [
+        "general"
+      ]
+    },
+    {
       "no": "1579472",
       "title": "인간은 자기들 스스로에게 너무 거대한 사기를 쳤음",
-      "recommend": 69,
+      "recommend": 70,
       "comments": 85,
       "author": "ㅇㅇ",
       "created_at_raw": "12.03",
@@ -189,7 +203,7 @@
     {
       "no": "1580157",
       "title": "기술이 지수적으로 발전한다는 증거",
-      "recommend": 67,
+      "recommend": 68,
       "comments": 62,
       "author": "미짱세용",
       "created_at_raw": "12.03",
@@ -217,7 +231,7 @@
     {
       "no": "1581075",
       "title": "대회) 지피짱과 함께하는 건강검진",
-      "recommend": 65,
+      "recommend": 66,
       "comments": 44,
       "author": "인디언빔밥",
       "created_at_raw": "12.04",
@@ -229,31 +243,17 @@
       ]
     },
     {
-      "no": "1582289",
-      "title": "특갤러 필독) 일론 최근 인터뷰 전체 요약",
+      "no": "1584369",
+      "title": "유입과 달리 특붕이들이 OAI 망했다 호들갑 안 떠는 이유",
       "recommend": 65,
-      "comments": 22,
+      "comments": 23,
       "author": "ㅇㅇ",
-      "created_at_raw": "12.04",
-      "created_at": "2026-12-04T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582289",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1584369",
       "body_excerpt": "",
       "tags": [
-        "general"
-      ]
-    },
-    {
-      "no": "1575982",
-      "title": "2027 AGI, 2028 ASI, 2029 특이점",
-      "recommend": 64,
-      "comments": 54,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1575982",
-      "body_excerpt": "",
-      "tags": [
-        "general"
+        "ai"
       ]
     },
     {
@@ -271,31 +271,31 @@
       ]
     },
     {
-      "no": "1576700",
-      "title": "모두의 ai <- 걍 통신사들 마케팅 수수료 장사에 세금 퍼주기임",
+      "no": "1579590",
+      "title": "지금 돌이켜보니까 대단하신 분",
       "recommend": 63,
-      "comments": 33,
-      "author": "보미코",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1576700",
-      "body_excerpt": "",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "no": "1577155",
-      "title": "\"2045년 가정집 사진\"",
-      "recommend": 63,
-      "comments": 19,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577155",
+      "comments": 46,
+      "author": "웅오",
+      "created_at_raw": "12.03",
+      "created_at": "2026-12-03T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1579590",
       "body_excerpt": "",
       "tags": [
         "general"
+      ]
+    },
+    {
+      "no": "1584161",
+      "title": "대회툰] AI 깎던 노인",
+      "recommend": 63,
+      "comments": 22,
+      "author": "주승이",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1584161",
+      "body_excerpt": "",
+      "tags": [
+        "ai"
       ]
     },
     {
@@ -313,14 +313,14 @@
       ]
     },
     {
-      "no": "1579590",
-      "title": "지금 돌이켜보니까 대단하신 분",
-      "recommend": 62,
-      "comments": 46,
-      "author": "웅오",
+      "no": "1579586",
+      "title": "올해 테렌스타오가 뭔 자세로 나왔는지 기억하는데",
+      "recommend": 61,
+      "comments": 25,
+      "author": "ㅇㅇ",
       "created_at_raw": "12.03",
       "created_at": "2026-12-03T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1579590",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1579586",
       "body_excerpt": "",
       "tags": [
         "general"
@@ -338,20 +338,6 @@
       "body_excerpt": "",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "no": "1579586",
-      "title": "올해 테렌스타오가 뭔 자세로 나왔는지 기억하는데",
-      "recommend": 60,
-      "comments": 25,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.03",
-      "created_at": "2026-12-03T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1579586",
-      "body_excerpt": "",
-      "tags": [
-        "general"
       ]
     },
     {
@@ -383,70 +369,42 @@
       ]
     },
     {
-      "no": "1577489",
-      "title": "아모데이가 AI 개발 감속하자고 할 수 있음 (O)",
+      "no": "1584724",
+      "title": "따거가 ㅈㄴ웃기네 진짜",
       "recommend": 59,
-      "comments": 37,
+      "comments": 23,
       "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577489",
+      "created_at_raw": "00:45",
+      "created_at": "2026-12-06T00:45:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1584724",
+      "body_excerpt": "",
+      "tags": [
+        "humor"
+      ]
+    },
+    {
+      "no": "1583479",
+      "title": "oai 이번에 푸앵카레 난제 푼 거 큰일 낸 거 맞는 거 같은데",
+      "recommend": 59,
+      "comments": 13,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1583479",
       "body_excerpt": "",
       "tags": [
         "ai"
       ]
     },
     {
-      "no": "1582713",
-      "title": "AI 재귀개선 특이점이 오게 되는 현실적인 과정 설명",
+      "no": "1582287",
+      "title": "지금이 인류가 가장 조심해야만 하는 순간인 이유",
       "recommend": 58,
-      "comments": 47,
+      "comments": 34,
       "author": "초존도초",
-      "created_at_raw": "03:50",
-      "created_at": "2026-12-05T03:50:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582713",
-      "body_excerpt": "",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "no": "1577621",
-      "title": "ai에 반발하는 사람들은 99% 자기가 우위를 점하고싶어함",
-      "recommend": 58,
-      "comments": 42,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577621",
-      "body_excerpt": "",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "no": "1576788",
-      "title": "특이점이 온 2026 일본 올해의 신어",
-      "recommend": 57,
-      "comments": 26,
-      "author": "Azurespace",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1576788",
-      "body_excerpt": "",
-      "tags": [
-        "general"
-      ]
-    },
-    {
-      "no": "1577109",
-      "title": "과도기 준비 끝냈다",
-      "recommend": 56,
-      "comments": 21,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577109",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582287",
       "body_excerpt": "",
       "tags": [
         "general"
@@ -455,7 +413,7 @@
     {
       "no": "1579484",
       "title": "고찰) 성비로 알아보는 인간 지능의 편향성과 병목",
-      "recommend": 55,
+      "recommend": 56,
       "comments": 177,
       "author": "ㅇㅇ",
       "created_at_raw": "12.03",
@@ -464,6 +422,20 @@
       "body_excerpt": "",
       "tags": [
         "general"
+      ]
+    },
+    {
+      "no": "1583278",
+      "title": "최근 발전에대한 백악관 피셜 떳다..png",
+      "recommend": 56,
+      "comments": 24,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1583278",
+      "body_excerpt": "",
+      "tags": [
+        "humor"
       ]
     },
     {
@@ -481,31 +453,45 @@
       ]
     },
     {
-      "no": "1577131",
-      "title": "저거 신고까지 간 과정 대충 보이긴하노 ㅋㅋㅋ",
+      "no": "1581648",
+      "title": "이거 보니 지금이 진짜 디스토피아란 게 실감되네.",
       "recommend": 55,
-      "comments": 12,
+      "comments": 18,
       "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577131",
-      "body_excerpt": "",
-      "tags": [
-        "humor"
-      ]
-    },
-    {
-      "no": "1577412",
-      "title": "아모데이가 유일하게 행복할때",
-      "recommend": 54,
-      "comments": 20,
-      "author": "yyysss",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1577412",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581648",
       "body_excerpt": "",
       "tags": [
         "general"
+      ]
+    },
+    {
+      "no": "1580769",
+      "title": "요새 지피티 특)",
+      "recommend": 54,
+      "comments": 38,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580769",
+      "body_excerpt": "",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "no": "1584056",
+      "title": "ㅅㅂ 이거 개웃기네 ㅋㅋ",
+      "recommend": 54,
+      "comments": 37,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1584056",
+      "body_excerpt": "",
+      "tags": [
+        "humor"
       ]
     },
     {
@@ -523,31 +509,31 @@
       ]
     },
     {
-      "no": "1580769",
-      "title": "요새 지피티 특)",
+      "no": "1583548",
+      "title": "석사과정 하는 중인데 난 매일 '이게 맞나?' 하는 생각을 함",
       "recommend": 53,
-      "comments": 39,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.04",
-      "created_at": "2026-12-04T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580769",
+      "comments": 49,
+      "author": "모스코",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1583548",
       "body_excerpt": "",
       "tags": [
         "general"
       ]
     },
     {
-      "no": "1582287",
-      "title": "지금이 인류가 가장 조심해야만 하는 순간인 이유",
+      "no": "1581260",
+      "title": "무표정으로 XX하는 지피쨩...jpg",
       "recommend": 53,
-      "comments": 33,
-      "author": "초존도초",
+      "comments": 27,
+      "author": "ㅇㅇ",
       "created_at_raw": "12.04",
       "created_at": "2026-12-04T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582287",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581260",
       "body_excerpt": "",
       "tags": [
-        "general"
+        "humor"
       ]
     },
     {
@@ -559,20 +545,6 @@
       "created_at_raw": "12.03",
       "created_at": "2026-12-03T12:00:00+09:00",
       "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580048",
-      "body_excerpt": "",
-      "tags": [
-        "general"
-      ]
-    },
-    {
-      "no": "1575601",
-      "title": "야, 박현준. 가서 석궁 사와.",
-      "recommend": 53,
-      "comments": 1,
-      "author": "EventHorizon",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1575601",
       "body_excerpt": "",
       "tags": [
         "general"
@@ -607,34 +579,6 @@
       ]
     },
     {
-      "no": "1581260",
-      "title": "무표정으로 XX하는 지피쨩...jpg",
-      "recommend": 51,
-      "comments": 27,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.04",
-      "created_at": "2026-12-04T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581260",
-      "body_excerpt": "",
-      "tags": [
-        "humor"
-      ]
-    },
-    {
-      "no": "1575876",
-      "title": "학습중인 딥시크 4.1 pro쟝",
-      "recommend": 51,
-      "comments": 24,
-      "author": "ㅇㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1575876",
-      "body_excerpt": "",
-      "tags": [
-        "general"
-      ]
-    },
-    {
       "no": "1580021",
       "title": "저희 분쟁없도록 정하고 갑시다.",
       "recommend": 50,
@@ -649,10 +593,24 @@
       ]
     },
     {
+      "no": "1584605",
+      "title": "제미나이 코드에서 크립톤, 코발트와 완전 신모델 포착",
+      "recommend": 50,
+      "comments": 26,
+      "author": "회색",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1584605",
+      "body_excerpt": "",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "no": "1578495",
       "title": "불가능무새의 4단계 패턴",
       "recommend": 50,
-      "comments": 23,
+      "comments": 24,
       "author": "릿저씨",
       "created_at_raw": "12.03",
       "created_at": "2026-12-03T12:00:00+09:00",
@@ -663,17 +621,17 @@
       ]
     },
     {
-      "no": "1575981",
-      "title": "순수체급 ㅋㅋㅋㅋ",
+      "no": "1583160",
+      "title": "이미 llm한테 지능 뒤쳐졌으면 개추",
       "recommend": 49,
-      "comments": 37,
-      "author": "ㅇㅇ",
-      "created_at_raw": "12.02",
-      "created_at": "2026-12-02T12:00:00+09:00",
-      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1575981",
+      "comments": 32,
+      "author": "깡계1",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1583160",
       "body_excerpt": "",
       "tags": [
-        "humor"
+        "ai"
       ]
     },
     {
@@ -705,12 +663,55 @@
         "ai",
         "openai"
       ]
+    },
+    {
+      "no": "1579468",
+      "title": "자추는 쪽팔린 일이 아니다",
+      "recommend": 48,
+      "comments": 34,
+      "author": "인디언빔밥",
+      "created_at_raw": "12.03",
+      "created_at": "2026-12-03T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1579468",
+      "body_excerpt": "",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "no": "1581239",
+      "title": "근데 진짜 현금 사정이 안좋은 새끼는 따로 있지 않냐 ㅋㅋㅋㅋ",
+      "recommend": 48,
+      "comments": 22,
+      "author": "ㅇㅇ",
+      "created_at_raw": "12.04",
+      "created_at": "2026-12-04T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1581239",
+      "body_excerpt": "",
+      "tags": [
+        "humor"
+      ]
+    },
+    {
+      "no": "1582991",
+      "title": "오픈AI 저번 주 논문에 본체보다 더 미친 거 숨겨져 있었네 ㄷㄷ",
+      "recommend": 48,
+      "comments": 21,
+      "author": "투기점",
+      "created_at_raw": "12.05",
+      "created_at": "2026-12-05T12:00:00+09:00",
+      "permalink": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1582991",
+      "body_excerpt": "",
+      "tags": [
+        "ai",
+        "openai"
+      ]
     }
   ],
   "stats": {
     "total": 50,
     "list_pages_failed": 0,
-    "dropped_old": 54,
+    "dropped_old": 55,
     "dropped_unparseable": 0,
     "max_pages_scanned": 5
   }

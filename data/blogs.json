@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T02:50:42.907262+00:00",
-  "cutoff": "2026-11-28T02:50:37.240848+00:00",
+  "generated_at": "2026-12-06T02:12:03.172646+00:00",
+  "cutoff": "2026-11-29T02:11:57.546438+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "source": "blog_deepmind",
@@ -29,6 +29,14 @@
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
     {
       "source": "blog_openai",
       "title": "Expanding AI access for California’s public servants",
@@ -99,7 +107,7 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "published_at": "2026-12-02T08:00:00+00:00",
       "author": "",
-      "lead_paragraph": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      "lead_paragraph": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
       "source": "blog_openai",
@@ -263,6 +271,14 @@
     },
     {
       "source": "blog_anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_at": "2026-12-05T19:47:04.749000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "source": "blog_anthropic",
       "title": "Claude Science, an AI workbench for scientists",
       "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
       "published_at": "2026-12-04T19:59:32.280000+00:00",
@@ -372,14 +388,6 @@
       "published_at": "2026-12-02T03:00:59.130000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Sonnet 5",
-      "url": "https://www.anthropic.com/news/claude-sonnet-5",
-      "published_at": "2026-12-02T03:00:59.129000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work."
     }
   ]
 }
