@@ -1,34 +1,58 @@
 {
-  "generated_at": "2026-12-08T07:03:14.707041+00:00",
-  "cutoff": "2026-12-01T07:03:08.304483+00:00",
+  "generated_at": "2026-12-09T05:25:34.012708+00:00",
+  "cutoff": "2026-12-02T05:25:31.101512+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 14
+      "count": 12
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 15
+      "count": 6
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "source": "blog_openai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
+      "source": "blog_openai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+    },
     {
       "source": "blog_openai",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -95,14 +119,6 @@
     },
     {
       "source": "blog_openai",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "author": "",
-      "lead_paragraph": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-    },
-    {
-      "source": "blog_openai",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "published_at": "2026-12-02T08:00:00+00:00",
@@ -110,52 +126,28 @@
       "lead_paragraph": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
-      "source": "blog_openai",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
-    },
-    {
-      "source": "blog_openai",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
-    },
-    {
-      "source": "blog_openai",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
-    },
-    {
-      "source": "blog_openai",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published_at": "2026-12-01T16:30:00+00:00",
-      "author": "",
-      "lead_paragraph": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
-    },
-    {
       "source": "blog_deepmind",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "published_at": "2026-12-01T17:01:46+00:00",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published_at": "2026-12-08T14:20:38+00:00",
       "author": "",
       "lead_paragraph": ""
     },
     {
-      "source": "blog_deepmind",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "published_at": "2026-12-01T16:58:29+00:00",
+      "source": "blog_huggingface",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published_at": "2026-12-08T20:06:21+00:00",
       "author": "",
-      "lead_paragraph": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": ""
     },
     {
       "source": "blog_huggingface",
@@ -183,14 +175,6 @@
     },
     {
       "source": "blog_huggingface",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "published_at": "2026-12-03T15:55:32+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "published_at": "2026-12-03T05:01:31+00:00",
@@ -202,22 +186,6 @@
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "published_at": "2026-12-02T15:06:47+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "published_at": "2026-12-01T15:50:26+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -268,78 +236,6 @@
       "published_at": "2026-12-02T13:54:20.757000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework"
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Haiku 4.5",
-      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
-      "published_at": "2026-12-02T03:00:59.138000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude Haiku 4.5, our latest small model, is available today to all users."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Claude Opus 4.6",
-      "url": "https://www.anthropic.com/news/claude-opus-4-6",
-      "published_at": "2026-12-02T03:00:59.137000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Opus 5",
-      "url": "https://www.anthropic.com/news/claude-opus-5",
-      "published_at": "2026-12-02T03:00:59.136000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Claude for Life Sciences",
-      "url": "https://www.anthropic.com/news/claude-for-life-sciences",
-      "published_at": "2026-12-02T03:00:59.135000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Corps",
-      "url": "https://www.anthropic.com/news/claude-corps",
-      "published_at": "2026-12-02T03:00:59.135000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing the Anthropic Cyber Mission",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "published_at": "2026-12-02T03:00:59.134000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Opus 4.5",
-      "url": "https://www.anthropic.com/news/claude-opus-4-5",
-      "published_at": "2026-12-02T03:00:59.133000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Introducing Claude Sonnet 4.5",
-      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-      "published_at": "2026-12-02T03:00:59.132000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Advancing Claude in healthcare and the life sciences",
-      "url": "https://www.anthropic.com/news/healthcare-life-sciences",
-      "published_at": "2026-12-02T03:00:59.131000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov."
     }
   ]
 }
