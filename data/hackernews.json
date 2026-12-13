@@ -1,207 +1,77 @@
 {
-  "generated_at": "2026-12-12T10:57:10.311724+00:00",
-  "cutoff": "2026-12-11T10:56:56.593225+00:00",
+  "generated_at": "2026-12-13T09:03:17.054344+00:00",
+  "cutoff": "2026-12-12T09:03:08.689091+00:00",
   "window_hours": 24,
   "items": [
     {
-      "hn_id": 50852005,
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "score": 1992,
-      "by": "theorchid",
-      "comments": 961,
-      "created_at": "2026-12-11T12:28:05+00:00",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "discussion_url": "https://news.ycombinator.com/item?id=50852005"
+      "hn_id": 50871734,
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "score": 190,
+      "by": "haunter",
+      "comments": 134,
+      "created_at": "2026-12-13T01:05:38+00:00",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "discussion_url": "https://news.ycombinator.com/item?id=50871734"
     },
     {
-      "hn_id": 50857431,
-      "title": "GPT-6.3 Astra",
-      "score": 1467,
-      "by": "sfkgtbor",
-      "comments": 797,
-      "created_at": "2026-12-11T18:57:48+00:00",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50857431"
+      "hn_id": 50869544,
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "score": 162,
+      "by": "serdemozkan",
+      "comments": 145,
+      "created_at": "2026-12-12T21:00:02+00:00",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "discussion_url": "https://news.ycombinator.com/item?id=50869544"
     },
     {
-      "hn_id": 50855390,
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "score": 455,
-      "by": "tosh",
-      "comments": 315,
-      "created_at": "2026-12-11T16:36:22+00:00",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "discussion_url": "https://news.ycombinator.com/item?id=50855390"
+      "hn_id": 50868134,
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "score": 103,
+      "by": "tuct",
+      "comments": 33,
+      "created_at": "2026-12-12T18:35:46+00:00",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "discussion_url": "https://news.ycombinator.com/item?id=50868134"
     },
     {
-      "hn_id": 50859326,
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "score": 418,
-      "by": "waximabbax",
-      "comments": 187,
-      "created_at": "2026-12-11T21:12:51+00:00",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "discussion_url": "https://news.ycombinator.com/item?id=50859326"
+      "hn_id": 50870425,
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "score": 62,
+      "by": "scuppernong",
+      "comments": 19,
+      "created_at": "2026-12-12T22:26:36+00:00",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "discussion_url": "https://news.ycombinator.com/item?id=50870425"
     },
     {
-      "hn_id": 50854831,
-      "title": "Ask HN: Technical books for learning AI?",
-      "score": 229,
-      "by": "Hack3r1729",
-      "comments": 108,
-      "created_at": "2026-12-11T15:57:15+00:00",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "discussion_url": "https://news.ycombinator.com/item?id=50854831"
-    },
-    {
-      "hn_id": 50855968,
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "score": 208,
-      "by": "mrkn1",
-      "comments": 40,
-      "created_at": "2026-12-11T17:12:56+00:00",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "discussion_url": "https://news.ycombinator.com/item?id=50855968"
-    },
-    {
-      "hn_id": 50857341,
-      "title": "What insurance claims say about Waymo safety",
-      "score": 203,
-      "by": "Animats",
-      "comments": 207,
-      "created_at": "2026-12-11T18:51:46+00:00",
-      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=50857341"
-    },
-    {
-      "hn_id": 50863065,
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "score": 137,
-      "by": "LatentFox",
-      "comments": 36,
-      "created_at": "2026-12-12T06:09:21+00:00",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50863065"
-    },
-    {
-      "hn_id": 50860741,
-      "title": "TensorFlow Enters Maintenance Mode",
-      "score": 135,
-      "by": "bear_with_me",
-      "comments": 31,
-      "created_at": "2026-12-11T23:26:07+00:00",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50860741"
-    },
-    {
-      "hn_id": 50861666,
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "score": 65,
-      "by": "baursha",
-      "comments": 22,
-      "created_at": "2026-12-12T01:34:36+00:00",
-      "url": "https://eraofai.org/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50861666"
-    },
-    {
-      "hn_id": 50860283,
-      "title": "AI is about to bestow income inequality we've never seen before",
+      "hn_id": 50869666,
+      "title": "Claude Ultra Plan now only 10x Pro",
       "score": 61,
-      "by": "tejohnso",
-      "comments": 32,
-      "created_at": "2026-12-11T22:36:40+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "discussion_url": "https://news.ycombinator.com/item?id=50860283"
+      "by": "franze",
+      "comments": 65,
+      "created_at": "2026-12-12T21:12:15+00:00",
+      "url": "https://claude.com/pricing",
+      "discussion_url": "https://news.ycombinator.com/item?id=50869666"
     },
     {
-      "hn_id": 50855832,
-      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-      "score": 60,
-      "by": "mooreds",
-      "comments": 52,
-      "created_at": "2026-12-11T17:03:34+00:00",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-      "discussion_url": "https://news.ycombinator.com/item?id=50855832"
+      "hn_id": 50868221,
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "score": 49,
+      "by": "ruckfool",
+      "comments": 14,
+      "created_at": "2026-12-12T18:44:52+00:00",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50868221"
     },
     {
-      "hn_id": 50861338,
-      "title": "Railway Websites: host static sites for free",
-      "score": 28,
-      "by": "4d66ba06",
-      "comments": 5,
-      "created_at": "2026-12-12T00:43:59+00:00",
-      "url": "https://blog.railway.com/p/railway-websites",
-      "discussion_url": "https://news.ycombinator.com/item?id=50861338"
-    },
-    {
-      "hn_id": 50863489,
-      "title": "Is AI killing Advent of Code? It's half the size it used to be",
-      "score": 21,
-      "by": "__natty__",
-      "comments": 36,
-      "created_at": "2026-12-12T07:46:04+00:00",
-      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50863489"
-    },
-    {
-      "hn_id": 50862931,
-      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-      "score": 17,
-      "by": "TheAlchemist",
-      "comments": 2,
-      "created_at": "2026-12-12T05:36:53+00:00",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-      "discussion_url": "https://news.ycombinator.com/item?id=50862931"
-    },
-    {
-      "hn_id": 50852850,
-      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
-      "score": 17,
-      "by": "baudehlo",
-      "comments": 2,
-      "created_at": "2026-12-11T13:41:53+00:00",
-      "url": "https://harakamail.com",
-      "discussion_url": "https://news.ycombinator.com/item?id=50852850"
-    },
-    {
-      "hn_id": 50862399,
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "score": 15,
-      "by": "danwills",
-      "comments": 2,
-      "created_at": "2026-12-12T03:38:42+00:00",
-      "url": "https://rdui.app",
-      "discussion_url": "https://news.ycombinator.com/item?id=50862399"
-    },
-    {
-      "hn_id": 50864361,
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "score": 9,
-      "by": "armcat",
+      "hn_id": 50872790,
+      "title": "HimitsuShell: Compile bash scripts to self contained obfuscated executables",
+      "score": 5,
+      "by": "mushstory",
       "comments": 0,
-      "created_at": "2026-12-12T10:19:00+00:00",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "discussion_url": "https://news.ycombinator.com/item?id=50864361"
-    },
-    {
-      "hn_id": 50864368,
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "score": 6,
-      "by": "versionninja",
-      "comments": 1,
-      "created_at": "2026-12-12T10:20:18+00:00",
-      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50864368"
-    },
-    {
-      "hn_id": 50862998,
-      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-      "score": 4,
-      "by": "synthiacipher",
-      "comments": 0,
-      "created_at": "2026-12-12T05:52:09+00:00",
-      "url": "https://www.signalandnoise.email/projects/geb-astra/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50862998"
+      "created_at": "2026-12-13T04:16:14+00:00",
+      "url": "https://github.com/HimitsuShell/HimitsuShell",
+      "discussion_url": "https://news.ycombinator.com/item?id=50872790"
     }
   ]
 }
