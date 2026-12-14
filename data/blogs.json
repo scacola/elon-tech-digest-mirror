@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:03:07.887982+00:00",
-  "cutoff": "2026-12-06T09:03:05.748335+00:00",
+  "generated_at": "2026-12-14T09:27:08.025078+00:00",
+  "cutoff": "2026-12-07T09:27:06.369516+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -19,13 +19,13 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 3
+      "count": 2
     }
   ],
   "items": [
@@ -254,14 +254,6 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
       "source": "blog_anthropic",
       "title": "Previewing the Model Hardware Standard",
       "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
@@ -276,14 +268,6 @@
       "published_at": "2026-12-11T00:24:09.783000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Anthropic announces closing of initial public offering",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "published_at": "2026-12-06T13:34:20.585000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares o"
     }
   ]
 }
