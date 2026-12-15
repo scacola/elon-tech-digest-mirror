@@ -1,87 +1,217 @@
 {
-  "generated_at": "2026-12-14T09:27:21.977806+00:00",
-  "cutoff": "2026-12-13T09:27:08.918626+00:00",
+  "generated_at": "2026-12-15T15:21:17.910565+00:00",
+  "cutoff": "2026-12-14T15:21:01.700671+00:00",
   "window_hours": 24,
   "items": [
     {
-      "hn_id": 50883914,
-      "title": "Young viewers are losing interest in AI-made content",
-      "score": 494,
-      "by": "randycupertino",
-      "comments": 588,
-      "created_at": "2026-12-14T01:37:28+00:00",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50883914"
+      "hn_id": 50899404,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "score": 779,
+      "by": "bigwheels",
+      "comments": 362,
+      "created_at": "2026-12-15T00:41:50+00:00",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50899404"
     },
     {
-      "hn_id": 50879862,
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "score": 409,
-      "by": "theanonymousone",
-      "comments": 259,
-      "created_at": "2026-12-13T19:06:06+00:00",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "discussion_url": "https://news.ycombinator.com/item?id=50879862"
+      "hn_id": 50893169,
+      "title": "Gemini Agent",
+      "score": 593,
+      "by": "asdfologist",
+      "comments": 293,
+      "created_at": "2026-12-14T17:12:31+00:00",
+      "url": "https://gemini.google/overview/agent/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50893169"
     },
     {
-      "hn_id": 50876782,
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "score": 299,
-      "by": "thepirateface",
-      "comments": 42,
-      "created_at": "2026-12-13T14:26:20+00:00",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "discussion_url": "https://news.ycombinator.com/item?id=50876782"
+      "hn_id": 50892409,
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "score": 520,
+      "by": "bilsbie",
+      "comments": 112,
+      "created_at": "2026-12-14T16:32:17+00:00",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50892409"
     },
     {
-      "hn_id": 50879674,
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "score": 98,
-      "by": "Anon84",
-      "comments": 64,
-      "created_at": "2026-12-13T18:47:49+00:00",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "discussion_url": "https://news.ycombinator.com/item?id=50879674"
+      "hn_id": 50894420,
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "score": 263,
+      "by": "ilamont",
+      "comments": 398,
+      "created_at": "2026-12-14T18:25:33+00:00",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "discussion_url": "https://news.ycombinator.com/item?id=50894420"
     },
     {
-      "hn_id": 50881179,
-      "title": "OpenDNS Service Unavailable to Users in Belgium",
+      "hn_id": 50893397,
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "score": 213,
+      "by": "james_impliu",
+      "comments": 26,
+      "created_at": "2026-12-14T17:25:06+00:00",
+      "url": "https://github.com/gradiated/grad",
+      "discussion_url": "https://news.ycombinator.com/item?id=50893397"
+    },
+    {
+      "hn_id": 50891904,
+      "title": "LLM Memory Calculator",
+      "score": 141,
+      "by": "sonabinu",
+      "comments": 25,
+      "created_at": "2026-12-14T16:01:18+00:00",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50891904"
+    },
+    {
+      "hn_id": 50899093,
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "score": 133,
+      "by": "slopinthebag",
+      "comments": 122,
+      "created_at": "2026-12-15T00:05:28+00:00",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50899093"
+    },
+    {
+      "hn_id": 50892628,
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "score": 120,
+      "by": "gmays",
+      "comments": 101,
+      "created_at": "2026-12-14T16:45:03+00:00",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50892628"
+    },
+    {
+      "hn_id": 50899739,
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "score": 105,
+      "by": "vilasa",
+      "comments": 52,
+      "created_at": "2026-12-15T01:24:02+00:00",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "discussion_url": "https://news.ycombinator.com/item?id=50899739"
+    },
+    {
+      "hn_id": 50899849,
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "score": 100,
+      "by": "renehsz",
+      "comments": 46,
+      "created_at": "2026-12-15T01:41:33+00:00",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "discussion_url": "https://news.ycombinator.com/item?id=50899849"
+    },
+    {
+      "hn_id": 50893372,
+      "title": "3M open-weight models, and what's inside one",
+      "score": 82,
+      "by": "notfried",
+      "comments": 20,
+      "created_at": "2026-12-14T17:23:32+00:00",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "discussion_url": "https://news.ycombinator.com/item?id=50893372"
+    },
+    {
+      "hn_id": 50891739,
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "score": 75,
+      "by": "4architmehta",
+      "comments": 43,
+      "created_at": "2026-12-14T15:50:47+00:00",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "discussion_url": "https://news.ycombinator.com/item?id=50891739"
+    },
+    {
+      "hn_id": 50903429,
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "score": 54,
+      "by": "exploraz",
+      "comments": 3,
+      "created_at": "2026-12-15T11:12:29+00:00",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50903429"
+    },
+    {
+      "hn_id": 50901955,
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
       "score": 32,
-      "by": "mritzmann",
+      "by": "N_Lens",
+      "comments": 9,
+      "created_at": "2026-12-15T07:26:51+00:00",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "discussion_url": "https://news.ycombinator.com/item?id=50901955"
+    },
+    {
+      "hn_id": 50897446,
+      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+      "score": 30,
+      "by": "makaimc",
       "comments": 13,
-      "created_at": "2026-12-13T21:00:34+00:00",
-      "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
-      "discussion_url": "https://news.ycombinator.com/item?id=50881179"
+      "created_at": "2026-12-14T21:31:50+00:00",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50897446"
     },
     {
-      "hn_id": 50884641,
-      "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-      "score": 24,
-      "by": "MilnerRoute",
-      "comments": 13,
-      "created_at": "2026-12-14T03:14:37+00:00",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=50884641"
+      "hn_id": 50900415,
+      "title": "Make your own phone widgets with Claude",
+      "score": 23,
+      "by": "foohis",
+      "comments": 5,
+      "created_at": "2026-12-15T03:05:37+00:00",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "discussion_url": "https://news.ycombinator.com/item?id=50900415"
     },
     {
-      "hn_id": 50884948,
-      "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
-      "score": 18,
-      "by": "berkeleyjunk",
-      "comments": 2,
-      "created_at": "2026-12-14T03:53:43+00:00",
-      "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
-      "discussion_url": "https://news.ycombinator.com/item?id=50884948"
-    },
-    {
-      "hn_id": 50885023,
-      "title": "SphereLUT – Zero-multiply K(4) lattice LLM runtime (C++20, CUDA/AVX-512, Lean 4)",
-      "score": 3,
-      "by": "Seas0n",
+      "hn_id": 50902547,
+      "title": "Open-weight models are a powerful check on market leaders",
+      "score": 16,
+      "by": "pretext",
       "comments": 0,
-      "created_at": "2026-12-14T04:02:28+00:00",
-      "url": "https://jordanendres.com/spherelut",
-      "discussion_url": "https://news.ycombinator.com/item?id=50885023"
+      "created_at": "2026-12-15T09:00:11+00:00",
+      "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50902547"
+    },
+    {
+      "hn_id": 50902486,
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "score": 15,
+      "by": "opwizardx",
+      "comments": 4,
+      "created_at": "2026-12-15T08:52:19+00:00",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "discussion_url": "https://news.ycombinator.com/item?id=50902486"
+    },
+    {
+      "hn_id": 50903238,
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "score": 15,
+      "by": "yonisto",
+      "comments": 13,
+      "created_at": "2026-12-15T10:40:41+00:00",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "discussion_url": "https://news.ycombinator.com/item?id=50903238"
+    },
+    {
+      "hn_id": 50901564,
+      "title": "Go Contributions in the LLM Era",
+      "score": 14,
+      "by": "Hixon10",
+      "comments": 1,
+      "created_at": "2026-12-15T06:18:45+00:00",
+      "url": "https://go.dev/blog/llm-era",
+      "discussion_url": "https://news.ycombinator.com/item?id=50901564"
+    },
+    {
+      "hn_id": 50902047,
+      "title": "Experimental Open Linux Driver for Intel GMA 500(Poulsbo)/600(Oak-Trail)",
+      "score": 3,
+      "by": "userbinator",
+      "comments": 0,
+      "created_at": "2026-12-15T07:42:13+00:00",
+      "url": "https://github.com/ishad0w/poulsback",
+      "discussion_url": "https://news.ycombinator.com/item?id=50902047"
     }
   ]
 }
