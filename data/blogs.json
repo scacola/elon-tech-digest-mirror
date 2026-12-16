@@ -1,34 +1,50 @@
 {
-  "generated_at": "2026-12-15T15:21:00.864707+00:00",
-  "cutoff": "2026-12-08T15:20:58.985287+00:00",
+  "generated_at": "2026-12-16T09:30:08.974601+00:00",
+  "cutoff": "2026-12-09T09:30:06.816373+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 3
+      "count": 6
     },
     {
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 11
+      "count": 13
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 2
+      "count": 4
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "source": "blog_openai",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
     {
       "source": "blog_openai",
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -36,6 +52,14 @@
       "published_at": "2026-12-15T06:00:00+00:00",
       "author": "",
       "lead_paragraph": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "source": "blog_openai",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
     },
     {
       "source": "blog_openai",
@@ -71,11 +95,11 @@
     },
     {
       "source": "blog_openai",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "published_at": "2026-12-14T00:00:00+00:00",
       "author": "",
-      "lead_paragraph": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+      "lead_paragraph": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
     },
     {
       "source": "blog_openai",
@@ -87,11 +111,11 @@
     },
     {
       "source": "blog_openai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "published_at": "2026-12-14T00:00:00+00:00",
       "author": "",
-      "lead_paragraph": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      "lead_paragraph": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
     },
     {
       "source": "blog_openai",
@@ -158,20 +182,28 @@
       "lead_paragraph": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
     },
     {
-      "source": "blog_openai",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published_at": "2026-12-09T09:00:00+00:00",
+      "source": "blog_deepmind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_at": "2026-12-15T18:01:30+00:00",
       "author": "",
-      "lead_paragraph": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      "lead_paragraph": ""
     },
     {
-      "source": "blog_openai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_at": "2026-12-08T18:00:00+00:00",
+      "source": "blog_deepmind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_at": "2026-12-15T17:53:30+00:00",
       "author": "",
-      "lead_paragraph": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_deepmind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_at": "2026-12-15T09:55:26+00:00",
+      "author": "",
+      "lead_paragraph": ""
     },
     {
       "source": "blog_deepmind",
@@ -199,9 +231,41 @@
     },
     {
       "source": "blog_huggingface",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "published_at": "2026-12-15T15:13:08+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "2026-12-15T00:00:00+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -218,14 +282,6 @@
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "url": "https://huggingface.co/blog/hf-s3ream",
       "published_at": "2026-12-11T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "published_at": "2026-12-10T19:15:09+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -278,26 +334,34 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
       "source": "blog_anthropic",
       "title": "Previewing the Model Hardware Standard",
       "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
-      "published_at": "2026-12-14T23:39:09.531000+00:00",
+      "published_at": "2026-12-15T22:40:33.548000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers."
     },
     {
       "source": "blog_anthropic",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_at": "2026-12-15T21:35:30.333000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Disrupting a deceptive recruitment operation",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published_at": "2026-12-15T19:10:55.553000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+    },
+    {
+      "source": "blog_anthropic",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "published_at": "2026-12-11T00:24:09.783000+00:00",
+      "published_at": "2026-12-15T19:04:52.121000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
     }
