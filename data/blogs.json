@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T01:46:13.859976+00:00",
-  "cutoff": "2026-12-10T01:46:10.752467+00:00",
+  "generated_at": "2026-12-18T00:19:56.327708+00:00",
+  "cutoff": "2026-12-11T00:19:53.787755+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 19
+      "count": 16
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "source": "blog_huggingface",
@@ -29,6 +29,22 @@
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
+    },
     {
       "source": "blog_openai",
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -111,14 +127,6 @@
     },
     {
       "source": "blog_openai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "published_at": "2026-12-14T00:00:00+00:00",
@@ -135,51 +143,19 @@
     },
     {
       "source": "blog_openai",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
+    },
+    {
+      "source": "blog_openai",
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_at": "2026-12-11T19:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>"
     },
     {
       "source": "blog_deepmind",
@@ -230,20 +206,44 @@
       "lead_paragraph": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
     },
     {
-      "source": "blog_deepmind",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "published_at": "2026-12-10T17:06:40+00:00",
+      "source": "blog_huggingface",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published_at": "2026-12-17T22:51:03+00:00",
       "author": "",
       "lead_paragraph": ""
     },
     {
-      "source": "blog_deepmind",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published_at": "2026-12-10T13:59:25+00:00",
+      "source": "blog_huggingface",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_at": "2026-12-17T19:24:18+00:00",
       "author": "",
-      "lead_paragraph": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": ""
     },
     {
       "source": "blog_huggingface",
@@ -258,14 +258,6 @@
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "published_at": "2026-12-16T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published_at": "2026-12-15T18:00:53+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -298,38 +290,6 @@
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "published_at": "2026-12-10T15:05:52+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "published_at": "2026-12-10T09:18:08+00:00",
       "author": "",
       "lead_paragraph": ""
     },
