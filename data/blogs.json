@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T00:19:56.327708+00:00",
-  "cutoff": "2026-12-11T00:19:53.787755+00:00",
+  "generated_at": "2026-12-19T00:12:11.991778+00:00",
+  "cutoff": "2026-12-12T00:12:09.823382+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 16
+      "count": 21
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "source": "blog_anthropic",
@@ -29,6 +29,54 @@
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+    },
     {
       "source": "blog_openai",
       "title": "Global post-election report",
@@ -63,19 +111,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
     },
     {
       "source": "blog_openai",
@@ -150,14 +198,6 @@
       "lead_paragraph": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -198,18 +238,18 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_deepmind",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published_at": "2026-12-11T14:59:34+00:00",
+      "source": "blog_huggingface",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published_at": "2026-12-18T05:00:13+00:00",
       "author": "",
-      "lead_paragraph": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+      "lead_paragraph": ""
     },
     {
       "source": "blog_huggingface",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "published_at": "2026-12-17T22:51:03+00:00",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -297,7 +337,7 @@
       "source": "blog_anthropic",
       "title": "Disrupting a deceptive recruitment operation",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "published_at": "2026-12-16T16:34:18.781000+00:00",
+      "published_at": "2026-12-18T23:46:46.848000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
     },
