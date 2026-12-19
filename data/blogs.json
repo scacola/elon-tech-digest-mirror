@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:12:11.991778+00:00",
-  "cutoff": "2026-12-12T00:12:09.823382+00:00",
+  "generated_at": "2026-12-19T23:47:43.453256+00:00",
+  "cutoff": "2026-12-12T23:47:40.425661+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 21
+      "count": 22
     },
     {
       "source": "blog_deepmind",
@@ -25,7 +25,7 @@
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 5
+      "count": 6
     }
   ],
   "items": [
@@ -55,11 +55,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
-      "lead_paragraph": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+      "lead_paragraph": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
     },
     {
       "source": "blog_openai",
@@ -71,11 +79,11 @@
     },
     {
       "source": "blog_openai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
-      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+      "lead_paragraph": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
     },
     {
       "source": "blog_openai",
@@ -111,19 +119,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published_at": "2026-12-15T18:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
     },
     {
       "source": "blog_openai",
@@ -183,19 +191,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "published_at": "2026-12-14T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
     },
     {
       "source": "blog_deepmind",
@@ -332,6 +340,14 @@
       "published_at": "2026-12-15T00:00:00+00:00",
       "author": "",
       "lead_paragraph": ""
+    },
+    {
+      "source": "blog_anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_at": "2026-12-19T16:01:24.149000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
     },
     {
       "source": "blog_anthropic",
