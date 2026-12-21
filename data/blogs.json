@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T23:47:43.453256+00:00",
-  "cutoff": "2026-12-12T23:47:40.425661+00:00",
+  "generated_at": "2026-12-21T00:17:37.402466+00:00",
+  "cutoff": "2026-12-14T00:17:34.487315+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 22
+      "count": 19
     },
     {
       "source": "blog_deepmind",
@@ -180,30 +180,6 @@
       "published_at": "2026-12-14T18:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
     },
     {
       "source": "blog_deepmind",
