@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:17:37.402466+00:00",
-  "cutoff": "2026-12-14T00:17:34.487315+00:00",
+  "generated_at": "2026-12-22T02:37:07.105887+00:00",
+  "cutoff": "2026-12-15T02:37:04.257254+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     {
       "source": "blog_deepmind",
@@ -19,16 +19,56 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 6
+      "count": 8
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
+    },
     {
       "source": "blog_openai",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -55,22 +95,6 @@
     },
     {
       "source": "blog_openai",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "published_at": "2026-12-18T00:00:00+00:00",
@@ -84,6 +108,22 @@
       "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
     },
     {
       "source": "blog_openai",
@@ -119,19 +159,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
     },
     {
       "source": "blog_openai",
@@ -148,38 +188,6 @@
       "published_at": "2026-12-15T08:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published_at": "2026-12-14T20:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>"
     },
     {
       "source": "blog_deepmind",
@@ -223,9 +231,17 @@
     },
     {
       "source": "blog_huggingface",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "published_at": "2026-12-18T05:00:13+00:00",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published_at": "2026-12-21T17:08:49+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -302,20 +318,20 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
+      "source": "blog_anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published_at": "2026-12-22T00:51:34.562000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "What we learned from holding a new frontier model back from capabilities research for 14 days."
     },
     {
-      "source": "blog_huggingface",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
+      "source": "blog_anthropic",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published_at": "2026-12-21T18:40:56.003000+00:00",
+      "author": "Anthropic",
+      "lead_paragraph": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
     },
     {
       "source": "blog_anthropic",
