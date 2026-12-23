@@ -1,207 +1,307 @@
 {
-  "generated_at": "2026-12-22T02:37:16.489292+00:00",
-  "cutoff": "2026-12-21T02:37:07.930201+00:00",
+  "generated_at": "2026-12-23T01:11:02.065296+00:00",
+  "cutoff": "2026-12-22T01:10:45.274605+00:00",
   "window_hours": 24,
   "items": [
     {
-      "hn_id": 50991352,
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "score": 865,
-      "by": "ISNIT",
-      "comments": 454,
-      "created_at": "2026-12-21T14:47:45+00:00",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50991352"
+      "hn_id": 51002442,
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "score": 1678,
+      "by": "hoodied",
+      "comments": 510,
+      "created_at": "2026-12-22T06:05:14+00:00",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "discussion_url": "https://news.ycombinator.com/item?id=51002442"
     },
     {
-      "hn_id": 50990681,
-      "title": "OpenAI Voyager",
-      "score": 552,
-      "by": "thm",
-      "comments": 398,
-      "created_at": "2026-12-21T13:58:01+00:00",
-      "url": "https://openai.com/index/voyager/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50990681"
+      "hn_id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 1273,
+      "by": "notfried",
+      "comments": 259,
+      "created_at": "2026-12-22T15:58:09+00:00",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51008586"
     },
     {
-      "hn_id": 50996047,
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "score": 473,
-      "by": "MonLiH",
-      "comments": 52,
-      "created_at": "2026-12-21T19:52:37+00:00",
-      "url": "https://commontraces.org/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50996047"
+      "hn_id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "score": 1267,
+      "by": "fnoef",
+      "comments": 522,
+      "created_at": "2026-12-22T07:21:28+00:00",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "discussion_url": "https://news.ycombinator.com/item?id=51002896"
     },
     {
-      "hn_id": 50990663,
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "score": 340,
-      "by": "chaos_emergent",
-      "comments": 158,
-      "created_at": "2026-12-21T13:56:21+00:00",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50990663"
-    },
-    {
-      "hn_id": 50989948,
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "score": 331,
-      "by": "frostbyte7",
-      "comments": 128,
-      "created_at": "2026-12-21T12:54:46+00:00",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "discussion_url": "https://news.ycombinator.com/item?id=50989948"
-    },
-    {
-      "hn_id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "score": 280,
-      "by": "acossta",
-      "comments": 87,
-      "created_at": "2026-12-21T15:50:02+00:00",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50992330"
-    },
-    {
-      "hn_id": 50989626,
-      "title": "I am not afraid for the future of mathematics",
-      "score": 222,
-      "by": "fcse",
-      "comments": 153,
-      "created_at": "2026-12-21T12:25:03+00:00",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50989626"
-    },
-    {
-      "hn_id": 50995231,
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "score": 126,
-      "by": "antimora",
-      "comments": 81,
-      "created_at": "2026-12-21T19:10:16+00:00",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50995231"
-    },
-    {
-      "hn_id": 50999318,
-      "title": "Apple Container (2025)",
-      "score": 125,
-      "by": "based2",
-      "comments": 19,
-      "created_at": "2026-12-21T23:42:42+00:00",
-      "url": "https://github.com/apple/container",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999318"
-    },
-    {
-      "hn_id": 50999499,
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "score": 123,
-      "by": "yearoftherabbit",
-      "comments": 24,
-      "created_at": "2026-12-21T23:59:00+00:00",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999499"
-    },
-    {
-      "hn_id": 50999634,
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "score": 108,
-      "by": "acossta",
-      "comments": 24,
-      "created_at": "2026-12-22T00:09:39+00:00",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999634"
-    },
-    {
-      "hn_id": 50993159,
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "score": 73,
-      "by": "giuliomagnifico",
-      "comments": 106,
-      "created_at": "2026-12-21T16:49:21+00:00",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "discussion_url": "https://news.ycombinator.com/item?id=50993159"
-    },
-    {
-      "hn_id": 50996897,
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "score": 45,
-      "by": "Bender",
-      "comments": 2,
-      "created_at": "2026-12-21T20:35:49+00:00",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "discussion_url": "https://news.ycombinator.com/item?id=50996897"
-    },
-    {
-      "hn_id": 50998800,
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "score": 44,
-      "by": "aburan28",
-      "comments": 11,
-      "created_at": "2026-12-21T22:56:11+00:00",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=50998800"
-    },
-    {
-      "hn_id": 50994192,
-      "title": "Updating Claude's Constitution",
-      "score": 28,
-      "by": "surprisetalk",
-      "comments": 2,
-      "created_at": "2026-12-21T18:00:19+00:00",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "discussion_url": "https://news.ycombinator.com/item?id=50994192"
-    },
-    {
-      "hn_id": 50996913,
-      "title": "GPT-6.2 Cyber",
-      "score": 16,
-      "by": "acossta",
-      "comments": 0,
-      "created_at": "2026-12-21T20:36:38+00:00",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50996913"
-    },
-    {
-      "hn_id": 51000342,
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "score": 13,
-      "by": "nreece",
-      "comments": 1,
-      "created_at": "2026-12-22T01:24:01+00:00",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "discussion_url": "https://news.ycombinator.com/item?id=51000342"
-    },
-    {
-      "hn_id": 50999646,
-      "title": "We paid for one normal Daytona account and got root access on 8 servers",
-      "score": 5,
-      "by": "dotmanish",
-      "comments": 0,
-      "created_at": "2026-12-22T00:10:55+00:00",
-      "url": "https://twitter.com/amartya_jha_/status/2135069123591995460",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999646"
-    },
-    {
-      "hn_id": 50999694,
-      "title": "Why biologists sense an AI reckoning ahead",
-      "score": 4,
-      "by": "jonbaer",
-      "comments": 1,
-      "created_at": "2026-12-22T00:15:37+00:00",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50999694"
+      "hn_id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 1248,
+      "by": "pif",
+      "comments": 552,
+      "created_at": "2026-12-22T09:36:14+00:00",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "discussion_url": "https://news.ycombinator.com/item?id=51004044"
     },
     {
       "hn_id": 51000839,
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 3,
+      "score": 1184,
       "by": "0xbadcafebee",
-      "comments": 0,
+      "comments": 627,
       "created_at": "2026-12-22T02:18:16+00:00",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "discussion_url": "https://news.ycombinator.com/item?id=51000839"
+    },
+    {
+      "hn_id": 51009951,
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "score": 618,
+      "by": "borisjabes",
+      "comments": 266,
+      "created_at": "2026-12-22T17:21:32+00:00",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "discussion_url": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+      "hn_id": 51010756,
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "score": 476,
+      "by": "iamdamian",
+      "comments": 478,
+      "created_at": "2026-12-22T18:13:58+00:00",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "discussion_url": "https://news.ycombinator.com/item?id=51010756"
+    },
+    {
+      "hn_id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "score": 374,
+      "by": "colingauvin",
+      "comments": 166,
+      "created_at": "2026-12-22T19:28:08+00:00",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51011848"
+    },
+    {
+      "hn_id": 51010557,
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "score": 280,
+      "by": "bennydog224",
+      "comments": 156,
+      "created_at": "2026-12-22T18:00:00+00:00",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "discussion_url": "https://news.ycombinator.com/item?id=51010557"
+    },
+    {
+      "hn_id": 51012173,
+      "title": "Google got Gemini back to the frontier",
+      "score": 232,
+      "by": "xnx",
+      "comments": 88,
+      "created_at": "2026-12-22T19:47:35+00:00",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012173"
+    },
+    {
+      "hn_id": 51010508,
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "score": 232,
+      "by": "garygitton",
+      "comments": 93,
+      "created_at": "2026-12-22T17:56:45+00:00",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "discussion_url": "https://news.ycombinator.com/item?id=51010508"
+    },
+    {
+      "hn_id": 51013474,
+      "title": "AI is worse for the climate than previously known",
+      "score": 218,
+      "by": "lurtbancaster",
+      "comments": 146,
+      "created_at": "2026-12-22T21:02:33+00:00",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51013474"
+    },
+    {
+      "hn_id": 51009503,
+      "title": "You probably want to train your own decision model",
+      "score": 160,
+      "by": "joshsny",
+      "comments": 37,
+      "created_at": "2026-12-22T16:53:20+00:00",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51009503"
+    },
+    {
+      "hn_id": 51012335,
+      "title": "Anthropic's Crypto-Notes",
+      "score": 146,
+      "by": "madars",
+      "comments": 61,
+      "created_at": "2026-12-22T19:56:29+00:00",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012335"
+    },
+    {
+      "hn_id": 51014479,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "score": 128,
+      "by": "perks_12",
+      "comments": 32,
+      "created_at": "2026-12-22T22:02:33+00:00",
+      "url": "https://mistral.ai/pricing/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51014479"
+    },
+    {
+      "hn_id": 51005287,
+      "title": "A Language Model Built by Hand",
+      "score": 94,
+      "by": "bearbin",
+      "comments": 33,
+      "created_at": "2026-12-22T11:50:33+00:00",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "discussion_url": "https://news.ycombinator.com/item?id=51005287"
+    },
+    {
+      "hn_id": 51012902,
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "score": 80,
+      "by": "angry_octet",
+      "comments": 10,
+      "created_at": "2026-12-22T20:30:35+00:00",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012902"
+    },
+    {
+      "hn_id": 51013783,
+      "title": "Making AI represent knowledge more accurately using less space",
+      "score": 54,
+      "by": "velmu",
+      "comments": 9,
+      "created_at": "2026-12-22T21:20:14+00:00",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "discussion_url": "https://news.ycombinator.com/item?id=51013783"
+    },
+    {
+      "hn_id": 51013352,
+      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+      "score": 51,
+      "by": "mo7061",
+      "comments": 0,
+      "created_at": "2026-12-22T20:56:14+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "discussion_url": "https://news.ycombinator.com/item?id=51013352"
+    },
+    {
+      "hn_id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "score": 44,
+      "by": "brushfoot",
+      "comments": 3,
+      "created_at": "2026-12-23T00:28:03+00:00",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "discussion_url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "hn_id": 51015090,
+      "title": "An update on OpenAI's approach to safety cases",
+      "score": 42,
+      "by": "Philpax",
+      "comments": 8,
+      "created_at": "2026-12-22T22:40:46+00:00",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51015090"
+    },
+    {
+      "hn_id": 51012824,
+      "title": "Anthropic makes data retention mandatory on all Claude plans",
+      "score": 27,
+      "by": "spwa4",
+      "comments": 1,
+      "created_at": "2026-12-22T20:26:33+00:00",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012824"
+    },
+    {
+      "hn_id": 51014633,
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "score": 22,
+      "by": "mococa",
+      "comments": 1,
+      "created_at": "2026-12-22T22:12:15+00:00",
+      "url": "https://silkcompute.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51014633"
+    },
+    {
+      "hn_id": 51015097,
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "score": 13,
+      "by": "severine",
+      "comments": 1,
+      "created_at": "2026-12-22T22:41:02+00:00",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "discussion_url": "https://news.ycombinator.com/item?id=51015097"
+    },
+    {
+      "hn_id": 51012866,
+      "title": "INTELLECT-5-mini: Automating Pretraining Research",
+      "score": 13,
+      "by": "Philpax",
+      "comments": 0,
+      "created_at": "2026-12-22T20:29:00+00:00",
+      "url": "https://www.primeintellect.ai/pretraining",
+      "discussion_url": "https://news.ycombinator.com/item?id=51012866"
+    },
+    {
+      "hn_id": 51016703,
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
+      "score": 8,
+      "by": "qainsights",
+      "comments": 0,
+      "created_at": "2026-12-23T00:55:07+00:00",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51016703"
+    },
+    {
+      "hn_id": 51016124,
+      "title": "100+ Claude Opus 5.6 Agents Rebuilt Manhattan, and It Runs in Your Browser",
+      "score": 7,
+      "by": "mgh2",
+      "comments": 0,
+      "created_at": "2026-12-23T00:04:18+00:00",
+      "url": "https://www.reddit.com/r/TopologyAI/comments/1yqtcem/100_claude_opus_56_agents_rebuilt_manhattan_and/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51016124"
+    },
+    {
+      "hn_id": 51015382,
+      "title": "Delivering Almost 2EB of GTA VI, Akamai Stats",
+      "score": 5,
+      "by": "fcq",
+      "comments": 1,
+      "created_at": "2026-12-22T23:03:56+00:00",
+      "url": "https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch",
+      "discussion_url": "https://news.ycombinator.com/item?id=51015382"
+    },
+    {
+      "hn_id": 51016198,
+      "title": "Tell HN: Claude ends support for DSA and DH on January 4",
+      "score": 5,
+      "by": "Shank",
+      "comments": 0,
+      "created_at": "2026-12-23T00:10:44+00:00",
+      "url": "https://news.ycombinator.com/item?id=51016198",
+      "discussion_url": "https://news.ycombinator.com/item?id=51016198"
+    },
+    {
+      "hn_id": 51014987,
+      "title": "Breaking Agent Sandboxes, Layer by Layer",
+      "score": 4,
+      "by": "matt_d",
+      "comments": 0,
+      "created_at": "2026-12-22T22:34:13+00:00",
+      "url": "https://blog.verina.io/agent-sandbox-layers/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51014987"
     }
   ]
 }

@@ -1,34 +1,58 @@
 {
-  "generated_at": "2026-12-22T02:37:07.105887+00:00",
-  "cutoff": "2026-12-15T02:37:04.257254+00:00",
+  "generated_at": "2026-12-23T01:10:34.798994+00:00",
+  "cutoff": "2026-12-16T01:10:31.876623+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 20
+      "count": 17
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 11
+      "count": 8
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 8
+      "count": 7
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>"
+    },
     {
       "source": "blog_openai",
       "title": "Introducing OpenAI Voyager",
@@ -55,19 +79,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "published_at": "2026-12-21T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
     },
     {
       "source": "blog_openai",
@@ -95,14 +119,6 @@
     },
     {
       "source": "blog_openai",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "published_at": "2026-12-18T00:00:00+00:00",
@@ -111,11 +127,11 @@
     },
     {
       "source": "blog_openai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
-      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+      "lead_paragraph": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
     },
     {
       "source": "blog_openai",
@@ -124,6 +140,14 @@
       "published_at": "2026-12-18T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
     },
     {
       "source": "blog_openai",
@@ -142,52 +166,12 @@
       "lead_paragraph": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_at": "2026-12-16T00:00:00+00:00",
+      "source": "blog_deepmind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00",
       "author": "",
-      "lead_paragraph": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>"
+      "lead_paragraph": "An early assessment of Google DeepMind’s built-in security oversight agent."
     },
     {
       "source": "blog_deepmind",
@@ -202,30 +186,6 @@
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "published_at": "2026-12-16T16:00:35+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "published_at": "2026-12-15T18:01:30+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "published_at": "2026-12-15T17:53:30+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "published_at": "2026-12-15T09:55:26+00:00",
       "author": "",
       "lead_paragraph": ""
     },
@@ -294,30 +254,6 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "published_at": "2026-12-15T15:47:52+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "published_at": "2026-12-15T15:13:08+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
       "source": "blog_anthropic",
       "title": "Piloting a speed limit on AI self-improvement",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
@@ -372,14 +308,6 @@
       "published_at": "2026-12-16T10:59:36.752000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "published_at": "2026-12-15T19:04:52.121000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
     }
   ]
 }
