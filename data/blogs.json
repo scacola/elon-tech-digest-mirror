@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:10:34.798994+00:00",
-  "cutoff": "2026-12-16T01:10:31.876623+00:00",
+  "generated_at": "2026-12-24T01:16:28.452946+00:00",
+  "cutoff": "2026-12-17T01:16:26.331569+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -13,22 +13,30 @@
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 8
+      "count": 5
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 7
+      "count": 4
     }
   ],
   "items": [
+    {
+      "source": "blog_openai",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
+    },
     {
       "source": "blog_openai",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -79,19 +87,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "published_at": "2026-12-21T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
     },
     {
       "source": "blog_openai",
@@ -158,36 +166,12 @@
       "lead_paragraph": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "published_at": "2026-12-22T14:02:46+00:00",
       "author": "",
       "lead_paragraph": "An early assessment of Google DeepMind’s built-in security oversight agent."
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "author": "",
-      "lead_paragraph": ""
     },
     {
       "source": "blog_huggingface",
@@ -230,30 +214,6 @@
       "lead_paragraph": ""
     },
     {
-      "source": "blog_huggingface",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "published_at": "2026-12-16T12:20:44+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
       "source": "blog_anthropic",
       "title": "Piloting a speed limit on AI self-improvement",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
@@ -284,30 +244,6 @@
       "published_at": "2026-12-18T23:46:46.848000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Previewing the Model Hardware Standard",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
-      "published_at": "2026-12-16T15:59:16.417000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "published_at": "2026-12-16T15:50:13.276000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "published_at": "2026-12-16T10:59:36.752000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
     }
   ]
 }
