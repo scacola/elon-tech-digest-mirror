@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T01:16:28.452946+00:00",
-  "cutoff": "2026-12-17T01:16:26.331569+00:00",
+  "generated_at": "2026-12-25T01:11:16.796936+00:00",
+  "cutoff": "2026-12-18T01:11:14.073556+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 17
+      "count": 13
     },
     {
       "source": "blog_deepmind",
@@ -19,7 +19,7 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 5
+      "count": 2
     },
     {
       "source": "blog_anthropic",
@@ -36,6 +36,14 @@
       "published_at": "2026-12-23T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>"
     },
     {
       "source": "blog_openai",
@@ -87,19 +95,19 @@
     },
     {
       "source": "blog_openai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
-    },
-    {
-      "source": "blog_openai",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "published_at": "2026-12-21T00:00:00+00:00",
       "author": "",
       "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
+    },
+    {
+      "source": "blog_openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "author": "",
+      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
     },
     {
       "source": "blog_openai",
@@ -126,46 +134,6 @@
       "lead_paragraph": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -186,30 +154,6 @@
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "published_at": "2026-12-21T17:08:49+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "published_at": "2026-12-17T17:52:43+00:00",
       "author": "",
       "lead_paragraph": ""
     },
