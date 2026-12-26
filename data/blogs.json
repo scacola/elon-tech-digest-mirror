@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T01:11:16.796936+00:00",
-  "cutoff": "2026-12-18T01:11:14.073556+00:00",
+  "generated_at": "2026-12-26T01:01:03.670819+00:00",
+  "cutoff": "2026-12-19T01:01:01.237485+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 13
+      "count": 10
     },
     {
       "source": "blog_deepmind",
@@ -25,7 +25,7 @@
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 4
+      "count": 3
     }
   ],
   "items": [
@@ -110,30 +110,6 @@
       "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -180,14 +156,6 @@
       "published_at": "2026-12-19T16:01:24.149000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Disrupting a deceptive recruitment operation",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "published_at": "2026-12-18T23:46:46.848000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
     }
   ]
 }
