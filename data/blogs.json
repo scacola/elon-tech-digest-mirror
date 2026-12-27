@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T01:01:03.670819+00:00",
-  "cutoff": "2026-12-19T01:01:01.237485+00:00",
+  "generated_at": "2026-12-27T00:28:21.446479+00:00",
+  "cutoff": "2026-12-20T00:28:19.950148+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -25,7 +25,7 @@
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 3
+      "count": 2
     }
   ],
   "items": [
@@ -148,14 +148,6 @@
       "published_at": "2026-12-21T18:40:56.003000+00:00",
       "author": "Anthropic",
       "lead_paragraph": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published_at": "2026-12-19T16:01:24.149000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
     }
   ]
 }
