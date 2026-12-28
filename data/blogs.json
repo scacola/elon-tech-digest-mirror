@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T00:28:21.446479+00:00",
-  "cutoff": "2026-12-20T00:28:19.950148+00:00",
+  "generated_at": "2026-12-28T00:47:49.708398+00:00",
+  "cutoff": "2026-12-21T00:47:47.232985+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "source": "blog_huggingface",
@@ -94,20 +94,12 @@
       "lead_paragraph": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published_at": "2026-12-21T00:00:00+00:00",
+      "source": "blog_deepmind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31+00:00",
       "author": "",
-      "lead_paragraph": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
+      "lead_paragraph": ""
     },
     {
       "source": "blog_deepmind",

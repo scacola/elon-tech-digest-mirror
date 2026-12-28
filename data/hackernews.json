@@ -1,127 +1,137 @@
 {
-  "generated_at": "2026-12-27T00:28:31.284212+00:00",
-  "cutoff": "2026-12-26T00:28:22.231313+00:00",
+  "generated_at": "2026-12-28T00:48:12.813054+00:00",
+  "cutoff": "2026-12-27T00:47:58.651530+00:00",
   "window_hours": 24,
   "items": [
     {
-      "hn_id": 51062875,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 732,
-      "by": "ksec",
-      "comments": 309,
-      "created_at": "2026-12-26T16:19:19+00:00",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "discussion_url": "https://news.ycombinator.com/item?id=51062875"
+      "hn_id": 51072023,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "score": 503,
+      "by": "DeepLogin",
+      "comments": 249,
+      "created_at": "2026-12-27T09:16:39+00:00",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "discussion_url": "https://news.ycombinator.com/item?id=51072023"
     },
     {
-      "hn_id": 51062008,
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "score": 246,
-      "by": "_tk_",
-      "comments": 140,
-      "created_at": "2026-12-26T15:20:23+00:00",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "discussion_url": "https://news.ycombinator.com/item?id=51062008"
-    },
-    {
-      "hn_id": 51062125,
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "score": 216,
-      "by": "Bluestein",
-      "comments": 134,
-      "created_at": "2026-12-26T15:29:30+00:00",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "discussion_url": "https://news.ycombinator.com/item?id=51062125"
-    },
-    {
-      "hn_id": 51058031,
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "score": 179,
-      "by": "surprisetalk",
-      "comments": 191,
-      "created_at": "2026-12-26T06:21:09+00:00",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "discussion_url": "https://news.ycombinator.com/item?id=51058031"
-    },
-    {
-      "hn_id": 51063812,
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "score": 161,
-      "by": "shakermaker83",
-      "comments": 196,
-      "created_at": "2026-12-26T17:23:59+00:00",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "discussion_url": "https://news.ycombinator.com/item?id=51063812"
-    },
-    {
-      "hn_id": 51057952,
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "score": 151,
-      "by": "geox",
-      "comments": 32,
-      "created_at": "2026-12-26T06:07:48+00:00",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51057952"
-    },
-    {
-      "hn_id": 51063954,
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 137,
+      "hn_id": 51073598,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "score": 344,
       "by": "acossta",
-      "comments": 61,
-      "created_at": "2026-12-26T17:35:31+00:00",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "discussion_url": "https://news.ycombinator.com/item?id=51063954"
+      "comments": 273,
+      "created_at": "2026-12-27T13:29:24+00:00",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "discussion_url": "https://news.ycombinator.com/item?id=51073598"
     },
     {
-      "hn_id": 51067754,
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "score": 18,
-      "by": "atcole",
-      "comments": 27,
-      "created_at": "2026-12-26T22:49:13+00:00",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51067754"
+      "hn_id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "score": 218,
+      "by": "sebastian_z",
+      "comments": 97,
+      "created_at": "2026-12-27T15:05:27+00:00",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51074580"
     },
     {
-      "hn_id": 51066633,
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "score": 15,
-      "by": "barnabycarter",
-      "comments": 3,
-      "created_at": "2026-12-26T21:03:07+00:00",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "discussion_url": "https://news.ycombinator.com/item?id=51066633"
+      "hn_id": 51077249,
+      "title": "AI debt insurance cost surges to record level",
+      "score": 166,
+      "by": "cs702",
+      "comments": 90,
+      "created_at": "2026-12-27T19:28:49+00:00",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "discussion_url": "https://news.ycombinator.com/item?id=51077249"
     },
     {
-      "hn_id": 51066902,
-      "title": "How Coding with AI Made Me a Dumber Software Engineer",
+      "hn_id": 51074534,
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "score": 166,
+      "by": "rbinv",
+      "comments": 190,
+      "created_at": "2026-12-27T15:01:07+00:00",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51074534"
+    },
+    {
+      "hn_id": 51070257,
+      "title": "OSAI Defense",
+      "score": 161,
+      "by": "simonpure",
+      "comments": 50,
+      "created_at": "2026-12-27T04:16:32+00:00",
+      "url": "https://osaidefense.org/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51070257"
+    },
+    {
+      "hn_id": 51070459,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "score": 142,
+      "by": "peter_d_sherman",
+      "comments": 68,
+      "created_at": "2026-12-27T04:46:00+00:00",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51070459"
+    },
+    {
+      "hn_id": 51078365,
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "score": 62,
+      "by": "toomuchtodo",
+      "comments": 62,
+      "created_at": "2026-12-27T21:24:28+00:00",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "discussion_url": "https://news.ycombinator.com/item?id=51078365"
+    },
+    {
+      "hn_id": 51074359,
+      "title": "Google DeepMind: From AGI to ASI",
+      "score": 14,
+      "by": "Anon84",
+      "comments": 4,
+      "created_at": "2026-12-27T14:48:28+00:00",
+      "url": "https://arxiv.org/abs/2606.12683",
+      "discussion_url": "https://news.ycombinator.com/item?id=51074359"
+    },
+    {
+      "hn_id": 51076089,
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "score": 14,
+      "by": "babytech",
+      "comments": 4,
+      "created_at": "2026-12-27T17:28:52+00:00",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "discussion_url": "https://news.ycombinator.com/item?id=51076089"
+    },
+    {
+      "hn_id": 51079731,
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
       "score": 13,
-      "by": "piorus",
-      "comments": 0,
-      "created_at": "2026-12-26T21:27:34+00:00",
-      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-      "discussion_url": "https://news.ycombinator.com/item?id=51066902"
+      "by": "sadworld33",
+      "comments": 1,
+      "created_at": "2026-12-28T00:07:54+00:00",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "discussion_url": "https://news.ycombinator.com/item?id=51079731"
     },
     {
-      "hn_id": 51066020,
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "score": 9,
-      "by": "xabarquti",
-      "comments": 0,
-      "created_at": "2026-12-26T20:11:08+00:00",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "discussion_url": "https://news.ycombinator.com/item?id=51066020"
+      "hn_id": 51075286,
+      "title": "Pushing to main from an unmerged PR in oh-my-pi's review bot",
+      "score": 10,
+      "by": "coldblues",
+      "comments": 1,
+      "created_at": "2026-12-27T16:12:04+00:00",
+      "url": "https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi",
+      "discussion_url": "https://news.ycombinator.com/item?id=51075286"
     },
     {
-      "hn_id": 51068225,
-      "title": "US bill would require identity checks to download certain AI models",
-      "score": 6,
-      "by": "rasengan0",
+      "hn_id": 51073855,
+      "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
+      "score": 7,
+      "by": "maxharrison",
       "comments": 0,
-      "created_at": "2026-12-26T23:38:35+00:00",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "discussion_url": "https://news.ycombinator.com/item?id=51068225"
+      "created_at": "2026-12-27T13:57:07+00:00",
+      "url": "https://open-3d-london.maxharrison.me",
+      "discussion_url": "https://news.ycombinator.com/item?id=51073855"
     }
   ]
 }
