@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T00:47:49.708398+00:00",
-  "cutoff": "2026-12-21T00:47:47.232985+00:00",
+  "generated_at": "2026-12-29T03:33:34.588367+00:00",
+  "cutoff": "2026-12-22T03:33:33.383082+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 8
+      "count": 4
     },
     {
       "source": "blog_deepmind",
@@ -19,13 +19,13 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
       "source": "blog_anthropic",
       "url": "https://www.anthropic.com/sitemap.xml",
       "status": "ok (sitemap+og)",
-      "count": 2
+      "count": 0
     }
   ],
   "items": [
@@ -62,38 +62,6 @@
       "lead_paragraph": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
     },
     {
-      "source": "blog_openai",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T06:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published_at": "2026-12-21T05:44:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -108,38 +76,6 @@
       "published_at": "2026-12-22T14:02:46+00:00",
       "author": "",
       "lead_paragraph": "An early assessment of Google DeepMind’s built-in security oversight agent."
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published_at": "2026-12-21T18:12:39+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_huggingface",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "author": "",
-      "lead_paragraph": ""
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Piloting a speed limit on AI self-improvement",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "published_at": "2026-12-22T00:51:34.562000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "What we learned from holding a new frontier model back from capabilities research for 14 days."
-    },
-    {
-      "source": "blog_anthropic",
-      "title": "Updating Claude’s constitution",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "published_at": "2026-12-21T18:40:56.003000+00:00",
-      "author": "Anthropic",
-      "lead_paragraph": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
     }
   ]
 }

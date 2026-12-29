@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-28T00:47:58.507181+00:00",
-  "cutoff": "2026-12-25T00:47:49.860481+00:00",
+  "generated_at": "2026-12-29T03:33:35.290966+00:00",
+  "cutoff": "2026-12-26T03:33:34.710474+00:00",
   "window_hours": 72,
-  "items": [],
-  "error": "empty-after-filter: api_entries=120 dropped_old=120 cutoff=2026-12-25T00:47:49.860481+00:00"
+  "items": [
+    {
+      "arxiv_id": "2612.42515",
+      "title": "Shape-Morphing Mechanisms with Freeform Plates",
+      "authors": [
+        "Siqi Li",
+        "Haoyu Tang",
+        "Kan Chen",
+        "Kenny Tsu Wei Choo",
+        "Peng Song"
+      ],
+      "abstract": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacked plates to represent complex 2D shapes. We call this new class of mechanisms shape-morphing mechanisms with freeform plates, or simply plate morphers. To generate complex 2D shapes using plate morphers, we first model their topology, geometry, and kinematics. We then present an optimization-based approach to designing plate morphers, ass",
+      "primary_category": "cs.GR",
+      "submitted_at": "2026-12-26T03:48:57Z",
+      "updated_at": "2026-12-26T03:48:57Z",
+      "abs_url": "https://arxiv.org/abs/2612.42515",
+      "pdf_url": "https://arxiv.org/pdf/2612.42515.pdf"
+    },
+    {
+      "arxiv_id": "2612.42512",
+      "title": "LLMs and Formal Grammar",
+      "authors": [
+        "Daisuke Bekki"
+      ],
+      "abstract": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of an LLM is faithfully described as a finite automaton; internally, we argue, the Transformer is best understood as implementing a bounded parser for context-free grammars (CFGs). We defend this position by drawing together four methodologically independent lines of evidence: complexity-theoretic bounds on Transformers with and without Chain-of-Thought, formal learning theory for CFGs and multiple CFGs, a mechanistic account of CFG parsing via Rotary Position Embedding, and behavioral results---although not conclusive---on the limited generalization of Transformers to MCFG-recognizable languages.",
+      "primary_category": "cs.CL",
+      "submitted_at": "2026-12-26T03:42:25Z",
+      "updated_at": "2026-12-26T03:42:25Z",
+      "abs_url": "https://arxiv.org/abs/2612.42512",
+      "pdf_url": "https://arxiv.org/pdf/2612.42512.pdf"
+    }
+  ]
 }
