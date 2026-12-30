@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-29T03:33:34.588367+00:00",
-  "cutoff": "2026-12-22T03:33:33.383082+00:00",
+  "generated_at": "2026-12-30T01:50:06.449077+00:00",
+  "cutoff": "2026-12-23T01:50:05.603401+00:00",
   "window_days": 7,
   "attempted": [
     {
       "source": "blog_openai",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 4
+      "count": 0
     },
     {
       "source": "blog_deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "source": "blog_huggingface",
@@ -30,52 +30,12 @@
   ],
   "items": [
     {
-      "source": "blog_openai",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
-    },
-    {
-      "source": "blog_openai",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "author": "",
-      "lead_paragraph": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
-    },
-    {
       "source": "blog_deepmind",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "published_at": "2026-12-27T14:50:31+00:00",
       "author": "",
       "lead_paragraph": ""
-    },
-    {
-      "source": "blog_deepmind",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "author": "",
-      "lead_paragraph": "An early assessment of Google DeepMind’s built-in security oversight agent."
     }
   ]
 }
