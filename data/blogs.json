@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:34:46.599142+00:00",
-  "cutoff": "2026-12-24T01:34:45.538295+00:00",
+  "generated_at": "2027-01-01T01:51:33.450876+00:00",
+  "cutoff": "2026-12-25T01:51:32.749053+00:00",
   "window_days": 7,
   "attempted": [
     {
@@ -19,7 +19,7 @@
       "source": "blog_huggingface",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "source": "blog_anthropic",
@@ -34,6 +34,14 @@
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "published_at": "2026-12-27T14:50:31+00:00",
+      "author": "",
+      "lead_paragraph": ""
+    },
+    {
+      "source": "blog_huggingface",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "author": "",
       "lead_paragraph": ""
     }
